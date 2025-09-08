@@ -60,3 +60,68 @@ Kelebihan air → overhidrasi, bisa mengencerkan garam dalam darah dan berbahaya
 Kesimpulan
 
 Homeostasis tubuh manusia sangat bergantung pada kestabilan pH darah, tekanan darah, dan keseimbangan air. Ketiganya bekerja melalui sistem saraf, hormon, paru-paru, serta ginjal. Jika salah satu terganggu, maka kesehatan tubuh secara keseluruhan juga dapat terancam.
+
+
+
+
+//// Mulai dari sini
+Paper Biologi: Homeostasis pada Tubuh Manusia
+Pendahuluan
+
+Tubuh manusia memiliki mekanisme khusus untuk menjaga kondisi internalnya tetap stabil meskipun lingkungan luar berubah. Proses ini disebut homeostasis. Beberapa aspek penting yang diatur melalui homeostasis adalah kadar pH darah, tekanan darah, dan keseimbangan air. Ketiga faktor ini saling berkaitan untuk memastikan tubuh dapat berfungsi secara normal.
+
+1. Kadar pH Darah
+
+pH darah normal manusia berada pada kisaran 7,35–7,45. Nilai ini harus dijaga stabil, karena:
+
+Jika pH darah turun (<7,35) → disebut asidosis, dapat mengganggu kerja enzim dan sistem saraf.
+
+Jika pH darah naik (>7,45) → disebut alkalosis, juga berbahaya bagi fungsi tubuh.
+
+Tubuh menjaga pH dengan:
+
+Sistem buffer (misalnya bikarbonat/HCO₃⁻) yang menetralkan kelebihan asam atau basa.
+
+Paru-paru, yang mengatur kadar CO₂ (karena CO₂ berpengaruh terhadap keasaman darah).
+
+Ginjal, yang mengeluarkan ion H⁺ berlebih dan menyerap kembali ion bikarbonat.
+
+2. Tekanan Darah
+
+Tekanan darah adalah gaya dorong darah terhadap dinding pembuluh darah. Nilai normal rata-rata adalah sekitar 120/80 mmHg (sistolik/diastolik).
+
+Faktor yang memengaruhi tekanan darah:
+
+Kekuatan jantung dalam memompa darah.
+
+Elastisitas pembuluh darah.
+
+Volume darah yang beredar.
+
+Mekanisme pengaturan tekanan darah melibatkan:
+
+Sistem saraf otonom, yang dapat menaikkan atau menurunkan denyut jantung.
+
+Ginjal, yang mengatur jumlah cairan dan garam dalam tubuh.
+
+Hormon seperti renin, angiotensin, dan aldosteron.
+
+3. Keseimbangan Air
+
+Sekitar 60–70% tubuh manusia terdiri dari air. Keseimbangan air penting untuk menjaga volume darah, suhu tubuh, dan transportasi zat dalam sel.
+
+Pengaturan keseimbangan air dilakukan oleh:
+
+Ginjal, yang menyesuaikan jumlah air yang dikeluarkan lewat urin.
+
+Hormon ADH (Antidiuretic Hormone), yang mengatur penyerapan kembali air di ginjal.
+
+Rasa haus, sebagai sinyal tubuh ketika kadar cairan mulai menurun.
+
+Jika keseimbangan air terganggu:
+
+Kekurangan air → dehidrasi, menyebabkan lemah, pusing, bahkan gagal ginjal.
+
+Kelebihan air → overhidrasi, bisa mengencerkan garam dalam darah dan berbahaya bagi fungsi otak.
+
+Kesimpulan
